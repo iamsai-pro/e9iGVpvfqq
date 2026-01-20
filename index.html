@@ -1,0 +1,174 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PABOLU VENKATA SUBRAHMANYA DHEERAJ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hud-header">
+    <div class="logo">Dheeraj PV</div>
+    <nav class="hud-nav">
+      <ul>
+        <li><a href="#about" data-target="about">ABOUT</a></li>
+        <li><a href="#skills" data-target="skills">SKILLS</a></li>
+        <li><a href="#projects" data-target="projects">PROJECTS</a></li>
+        <li><a href="#education" data-target="education">EDUCATION</a></li>
+        <li><a href="#certifications" data-target="certifications">CERTIFICATIONS</a></li>
+        <li><a href="#contact" data-target="contact">CONTACT</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="cyberpunk-container">
+    <section id="about" class="panel" data-title="IDENTITY">
+      <div class="panel-header">IDENTITY</div>
+      <div class="panel-content">
+        <h1>PABOLU VENKATA SUBRAHMANYA DHEERAJ</h1>
+        <p>CARRIER OBJECTIVE<br>Work for an organization that provides me the opportunity to improve my skills and knowledge to grow along with the organization’s objective.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="panel" data-title="TECHNICAL STRENGTHS">
+      <div class="panel-header">TECHNICAL STRENGTHS</div>
+      <div class="panel-content">
+        <div class="skills-list">
+          <p><strong>Programming Languages:</strong> Python 3, Java</p>
+          <p><strong>Frameworks:</strong> Flask, Spring Boot, React js</p>
+          <p><strong>Web Technologies:</strong> HTML, CSS, Tailwindcss</p>
+          <p><strong>Database:</strong> Structured Query Language (SQL)</p>
+          <p><strong>Web Tools:</strong> Github, Git</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="panel" data-title="PROJECTS">
+      <div class="panel-header">PROJECTS</div>
+      <div class="panel-content">
+        <div class="project-item">
+          <h3>Full-Stack Firebase User Portfolio System</h3>
+          <ul>
+            <li>Developed user authentication, profile management, and file upload features using Firebase Authentication, Realtime Database & Storage.</li>
+            <li>Built a clean and responsive UI using HTML and CSS to ensure user-friendly interface.</li>
+            <li>Created an admin dashboard in Flask to manage user lifecycle (CRUD operations), leading to clean and structured data handling.</li>
+          </ul>
+        </div>
+        <div class="project-item">
+          <h3>Representation and Symbols of Nucleotide Sequence Data</h3>
+          <ul>
+            <li>Developed a tool that converts any input text into a DNA-base sequence (A, C, G, T) and displays the output in four distinct colours.</li>
+          </ul>
+        </div>
+        <div class="project-item">
+          <h3>Resume to Portfolio Generator</h3>
+          <ul>
+            <li>Built a full-stack application using React (Vite) and Flask that converts resume PDFs into AI-generated, responsive portfolio websites.</li>
+            <li>Automated deployment by integrating GitHub APIs to create repositories, upload HTML/CSS files, and deliver a live GitHub Pages link within seconds.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="panel" data-title="EDUCATION">
+      <div class="panel-header">EDUCATION</div>
+      <div class="panel-content">
+        <div class="education-item">
+          <h4>Bachelor of Engineering, Computer Science and Engineering</h4>
+          <p>R . M . D E n g i n e e r i n g C o l l e g e , C h e n n a i<br>2 0 2 2 - 2 0 2 6</p>
+          <p>CGPA: 7.70</p>
+        </div>
+        <div class="education-item">
+          <h4>Higher Secondary School</h4>
+          <p>N a r a y a n a J r . c o l l e g e , N e l l o r e<br>2 0 2 0 - 2 0 2 2</p>
+          <p>Percentage: 92.6</p>
+        </div>
+        <div class="education-item">
+          <h4>Secondary Education</h4>
+          <p>V i v e k a n a n d a H . S<br>2 0 2 0</p>
+          <p>Percentage: 76.17</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="panel" data-title="CERTIFICATIONS">
+      <div class="panel-header">CERTIFICATIONS</div>
+      <div class="panel-content">
+        <ul>
+          <li>DATA BASE MANAGEMENT SYSTEM - NPTEL</li>
+          <li>Responsive Web Design - freeCodeCamp</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="panel" data-title="CONTACT">
+      <div class="panel-header">CONTACT</div>
+      <div class="panel-content">
+        <p>B-11-582, Chennuru road, Buchi reddy palem</p>
+        <p>(+91)7032671918</p>
+        <p><a href="mailto:subrahmanyadheeraj1918@gmail.com">subrahmanyadheeraj1918@gmail.com</a></p>
+        <p><a href="https://dheeraj1918.github.io/portfolio/" target="_blank">Portfolio Link</a></p>
+        <p><a href="https://github.com/dheeraj1918" target="_blank">Github Profile</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="cyberpunk-footer">
+    <p class="status">SYSTEM STATUS: ONLINE</p>
+    <p class="credits">POWERED BY DHEERAJ PV & HARDWARE INFINITY</p>
+  </footer>
+
+  <script>
+    const panels = document.querySelectorAll('.panel');
+    const navLinks = document.querySelectorAll('.hud-nav a');
+    let activePanel = null;
+
+    function showPanel(targetId) {
+      const targetPanel = document.getElementById(targetId);
+
+      if (activePanel) {
+        activePanel.classList.remove('active');
+      }
+
+      if (targetPanel) {
+        targetPanel.classList.add('active');
+        activePanel = targetPanel;
+      }
+
+      // Update active nav link
+      navLinks.forEach(link => {
+        if (link.dataset.target === targetId) {
+          link.classList.add('active');
+        } else {
+          link.classList.remove('active');
+        }
+      });
+    }
+
+    navLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const targetId = link.dataset.target;
+        showPanel(targetId);
+      });
+    });
+
+    // Initial panel display
+    showPanel('about');
+
+    // Optional: Glitch effect for header
+    const logo = document.querySelector('.logo');
+    if (logo) {
+      logo.addEventListener('mouseover', () => {
+        logo.classList.add('glitch');
+        setTimeout(() => {
+          logo.classList.remove('glitch');
+        }, 500);
+      });
+    }
+  </script>
+
+</body>
+</html>
